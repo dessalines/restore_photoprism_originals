@@ -55,7 +55,7 @@ fn copy_original_file(image_data: &ImageAndJsonPaths, new_file_path: &Path) -> R
   );
   let parent = new_file_path.parent().context("No parent found")?;
   fs::create_dir_all(parent)?;
-  fs::copy(image_data.thumbnail_path.as_path(), &new_file_path)?;
+  fs::copy(image_data.thumbnail_path.as_path(), new_file_path)?;
   Ok(())
 }
 
